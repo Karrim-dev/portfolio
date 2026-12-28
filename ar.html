@@ -40,9 +40,9 @@
   <section class="hero" id="top">
     <div class="wrap hero-grid">
       <div class="hero-main">
-        <p class="kicker reveal">مهندس منتجات ذكاء اصطناعي</p>
         <h1>
-          <span class="line"><span class="word" style="--i:0">كريم</span> <span class="word" style="--i:1">أشرف</span></span>
+          <span class="name"><span class="word" style="--i:0">كريم أشرف</span></span>
+          <span class="hero-title"><span>مهندس منتجات ذكاء اصطناعي</span><span>مطوّر تطبيقات</span></span>
         </h1>
         <p class="role reveal" style="--d:260ms" dir="ltr">
           <span>AI Agents, RAG &amp; MCP</span>
@@ -79,7 +79,7 @@
           </div>
           <div>
             <dt>التركيز</dt>
-            <dd>وكلاء ذكاء اصطناعي، أتمتة، تطوير تطبيقات</dd>
+            <dd>منتجات ذكاء اصطناعي، أتمتة، أنظمة ماركتنج وسيلز، تطوير تطبيقات</dd>
           </div>
         </dl>
       </aside>
@@ -144,6 +144,20 @@
             ووركفلو تاني بيقرأ الردود، يربط كل رد بسجل الشركة الصح، يحدد مدى الاهتمام،
             ويحجز الاجتماعات المتفق عليها في Google Calendar. العملاء المحتملون والمراجعات
             والاجتماعات كلها متخزنة في Supabase.
+          </p>
+          <p>
+            المشكلة اللي بيحلها: فريق سيلز بيشتغل بإيده في سوق واقف، بيدوّر على شركات،
+            يفتح كل موقع، ويكتب أول إيميل بنفسه. النظام بيعمل البحث، وأول قراءة لكل موقع،
+            وأول نسخة من رسالة التواصل، ويسيب الحكم للشخص.
+          </p>
+          <p>
+            مبني كووركفلو n8n مستضاف بنفسه، حوالي 54 نود وستة وكلاء. Google Places بيلاقي
+            الشركات وبيكمّل صفحات لو النتايج الأولانية متخزنة قبل كده، وFirecrawl وPageSpeed
+            Insights بيغذّوا المراجعة، وموديلات Gemini بتعمل التحليل والكتابة، وSupabase
+            بيخزن العملاء المحتملين والمراجعات والاجتماعات. فيه وكيل تحقق بيرفض الإيميلات
+            المخمّنة وإيميلات الدليل وإيميلات شركة تانية قبل ما أي رسالة تتكتب. وعدد
+            الشركات المطلوب متتابع جوه الووركفلو نفسه، فأي نقص بيبدأ بحث جديد بدل ما
+            يرجع بعدد أقل في السكوت.
           </p>
         </div>
       </article>
@@ -249,6 +263,17 @@
           <p>
             فيه نسخة أندرويد منشورة على الريبو. المنتج في مرحلة النشر، مش متاح للعامة.
           </p>
+          <p>
+            المشكلة اللي بيحلها: الجيمات الصغيرة بتتابع العضويات والتجميد وإثباتات الدفع
+            بإيدها، وصاحب الجيم ماعندوش مكان واحد يشوف فيه مين فعّال ومين مجمّد ومين دفعه
+            مستني مراجعة. KAVYRO بيحط التلات أدوار على قاعدة بيانات واحدة بـ RLS، فصاحب
+            الجيم مابيشوفش غير صفوف جيمه هو.
+          </p>
+          <p>
+            مبني من الأول للآخر: Flutter وDart في التطبيق، وSupabase وPostgreSQL وراه،
+            وEdge Functions للفحوصات اللي على السيرفر، وبيئة beta منفصلة عشان أي تعديل
+            يتجرب قبل ما يوصل لبيانات الـ production.
+          </p>
           <p class="project-links">
             <a href="https://github.com/Karrim-dev/kavyro" target="_blank" rel="noopener">الريبو <span class="arrow" aria-hidden="true">&#8599;</span></a>
           </p>
@@ -265,19 +290,27 @@
       <div class="skills-grid">
         <div class="skill-col reveal">
           <h3>الأتمتة والوكلاء</h3>
-          <p>n8n، LangGraph، CrewAI، MCP، أنظمة متعددة الوكلاء، هندسة البرومبت، GoHighLevel، Make، Zapier</p>
+          <p>n8n، LangGraph، CrewAI، MCP، أنظمة متعددة الوكلاء، تنسيق الوكلاء، هندسة البرومبت، GoHighLevel، Make.com، Zapier، webhooks، اختبار وتصحيح الووركفلو، معالجة الأخطاء وإعادة المحاولة</p>
         </div>
         <div class="skill-col reveal" style="--d:80ms">
           <h3>الذكاء الاصطناعي والاسترجاع</h3>
-          <p>RAG، Pinecone، OpenAI، Gemini، LangChain، تقييم مخرجات الموديل</p>
+          <p>RAG، البحث الاتجاهي، خطوط الاسترجاع، تحليل وتقسيم المستندات، تقييم RAG، Pinecone، OpenAI، Gemini، Grok، LangChain، Docling، Chonkie، Ragas، تقييم مخرجات الموديل، التعامل مع الصوت والصور، Machine Learning</p>
         </div>
         <div class="skill-col reveal" style="--d:160ms">
           <h3>الباك إند والبيانات</h3>
-          <p>Python، FastAPI، Supabase، PostgreSQL، SQL، REST APIs</p>
+          <p>Python، FastAPI، JavaScript، SQL، Supabase، PostgreSQL، REST APIs، Supabase Auth و row-level security، Git و GitHub</p>
         </div>
         <div class="skill-col reveal" style="--d:240ms">
           <h3>الموبايل</h3>
-          <p>Flutter، Dart</p>
+          <p>Flutter، Dart، بناء نسخ أندرويد</p>
+        </div>
+        <div class="skill-col reveal" style="--d:320ms">
+          <h3>واجهات وتكاملات</h3>
+          <p>Google Places، Gmail، Google Calendar، Google Sheets، Microsoft Graph (Outlook)، WhatsApp Business API، Telegram Bot API، Evolution API، Facebook Graph API، Firecrawl، Tavily، PageSpeed Insights</p>
+        </div>
+        <div class="skill-col reveal" style="--d:400ms">
+          <h3>الويب والأدوات</h3>
+          <p>HTML و CSS، WordPress، SEO، Postman واختبار الـ APIs، Agile و Scrum</p>
         </div>
       </div>
     </div>
@@ -336,7 +369,7 @@
         <h2>تواصل</h2>
       </div>
       <p class="contact-title reveal">تواصل معايا</p>
-      <p class="contact-note reveal">لينكدإن أسرع طريقة توصلني.</p>
+      <p class="contact-note reveal">لينكدإن أسرع طريقة توصلني، والإيميل شغّال برضه.</p>
       <ul class="contact-links reveal">
         <li>
           <a href="https://www.linkedin.com/in/karrim-ashraf" target="_blank" rel="noopener">
@@ -349,6 +382,13 @@
           <a href="https://github.com/Karrim-dev" target="_blank" rel="noopener">
             <span class="contact-label">GitHub</span>
             <span class="contact-value" dir="ltr">Karrim-dev</span>
+            <span class="arrow" aria-hidden="true">&#8599;</span>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:kareemashraf332211@gmail.com">
+            <span class="contact-label">Email</span>
+            <span class="contact-value contact-value--email" dir="ltr">kareemashraf332211@gmail.com</span>
             <span class="arrow" aria-hidden="true">&#8599;</span>
           </a>
         </li>

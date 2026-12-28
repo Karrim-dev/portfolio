@@ -40,10 +40,9 @@
   <section class="hero" id="top">
     <div class="wrap hero-grid">
       <div class="hero-main">
-        <p class="kicker reveal">AI Product Engineer</p>
         <h1>
-          <span class="line"><span class="word" style="--i:0">Karrim</span></span>
-          <span class="line"><span class="word" style="--i:1">Ashraf</span></span>
+          <span class="name"><span class="word" style="--i:0">Karrim Ashraf</span></span>
+          <span class="hero-title"><span>AI Product Engineer</span><span>Software Developer (App Development)</span></span>
         </h1>
         <p class="role reveal" style="--d:260ms">
           <span>AI Agents, RAG &amp; MCP</span>
@@ -80,7 +79,7 @@
           </div>
           <div>
             <dt>Focus</dt>
-            <dd>AI agents, automation, app development</dd>
+            <dd>AI products, automation, marketing and sales systems, app development</dd>
           </div>
         </dl>
       </aside>
@@ -145,6 +144,21 @@
             A second workflow reads the replies, links each one to the right business record,
             judges interest, and books agreed meetings in Google Calendar. Leads, audits and
             meetings are stored in Supabase.
+          </p>
+          <p>
+            The problem it solves: a sales team working a slow market by hand, searching for
+            companies, opening each site and writing the first email themselves. The system does
+            the searching, the first read of each site and the first draft of the outreach, and
+            leaves the judgment to a person.
+          </p>
+          <p>
+            Built as a self-hosted n8n workflow of about 54 nodes and six AI agents. Google Places
+            finds the companies and pages on when the first results are already stored, Firecrawl
+            and PageSpeed Insights feed the audit, Gemini models do the analysis and the writing,
+            and Supabase holds leads, audits and meetings. A verification agent rejects guessed,
+            directory and other-company email addresses before anything is drafted. The requested
+            number of companies is tracked in the workflow itself, so a shortfall starts another
+            search instead of quietly returning fewer.
           </p>
         </div>
       </article>
@@ -251,6 +265,17 @@
             An Android release is published on the repository. The product is in deployment,
             not launched publicly.
           </p>
+          <p>
+            The problem it solves: small gyms track memberships, freezes and payment proofs by
+            hand, and an owner has no single place to see who is active, who is frozen and whose
+            payment is waiting for review. KAVYRO puts all three roles on one database with
+            row-level security, so an owner only ever sees their own gym's rows.
+          </p>
+          <p>
+            Built end to end: Flutter and Dart on the app side, Supabase and PostgreSQL behind it,
+            Edge Functions for the server-side checks, and a separate beta environment so a change
+            can be tested before it reaches production data.
+          </p>
           <p class="project-links">
             <a href="https://github.com/Karrim-dev/kavyro" target="_blank" rel="noopener">Repository <span class="arrow" aria-hidden="true">&#8599;</span></a>
           </p>
@@ -267,19 +292,27 @@
       <div class="skills-grid">
         <div class="skill-col reveal">
           <h3>Automation &amp; agents</h3>
-          <p>n8n, LangGraph, CrewAI, MCP, multi-agent systems, prompt engineering, GoHighLevel, Make, Zapier</p>
+          <p>n8n, LangGraph, CrewAI, MCP, multi-agent systems, agent orchestration, prompt engineering, GoHighLevel, Make.com, Zapier, webhooks, workflow testing and debugging, error handling and retries</p>
         </div>
         <div class="skill-col reveal" style="--d:80ms">
           <h3>AI &amp; retrieval</h3>
-          <p>RAG, Pinecone, OpenAI, Gemini, LangChain, LLM output evaluation</p>
+          <p>RAG, vector search, retrieval pipelines, document parsing and chunking, RAG evaluation, Pinecone, OpenAI, Gemini, Grok, LangChain, Docling, Chonkie, Ragas, LLM output evaluation, voice and image handling, Machine Learning</p>
         </div>
         <div class="skill-col reveal" style="--d:160ms">
           <h3>Backend &amp; data</h3>
-          <p>Python, FastAPI, Supabase, PostgreSQL, SQL, REST APIs</p>
+          <p>Python, FastAPI, JavaScript, SQL, Supabase, PostgreSQL, REST APIs, Supabase Auth and row-level security, Git and GitHub</p>
         </div>
         <div class="skill-col reveal" style="--d:240ms">
           <h3>Mobile</h3>
-          <p>Flutter, Dart</p>
+          <p>Flutter, Dart, Android release builds</p>
+        </div>
+        <div class="skill-col reveal" style="--d:320ms">
+          <h3>APIs &amp; integrations</h3>
+          <p>Google Places, Gmail, Google Calendar, Google Sheets, Microsoft Graph (Outlook), WhatsApp Business API, Telegram Bot API, Evolution API, Facebook Graph API, Firecrawl, Tavily, PageSpeed Insights</p>
+        </div>
+        <div class="skill-col reveal" style="--d:400ms">
+          <h3>Web &amp; tooling</h3>
+          <p>HTML and CSS, WordPress, SEO, Postman and API testing, Agile and Scrum</p>
         </div>
       </div>
     </div>
@@ -339,7 +372,7 @@
         <h2>Contact</h2>
       </div>
       <p class="contact-title reveal">Get in touch</p>
-      <p class="contact-note reveal">LinkedIn is the fastest way to reach me.</p>
+      <p class="contact-note reveal">LinkedIn is the fastest way to reach me. Email works just as well.</p>
       <ul class="contact-links reveal">
         <li>
           <a href="https://www.linkedin.com/in/karrim-ashraf" target="_blank" rel="noopener">
@@ -352,6 +385,13 @@
           <a href="https://github.com/Karrim-dev" target="_blank" rel="noopener">
             <span class="contact-label">GitHub</span>
             <span class="contact-value">Karrim-dev</span>
+            <span class="arrow" aria-hidden="true">&#8599;</span>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:kareemashraf332211@gmail.com">
+            <span class="contact-label">Email</span>
+            <span class="contact-value contact-value--email">kareemashraf332211@gmail.com</span>
             <span class="arrow" aria-hidden="true">&#8599;</span>
           </a>
         </li>
